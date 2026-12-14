@@ -1,0 +1,268 @@
+{
+  "site": {
+    "footerName": "Deniston",
+    "footerLine": "deniston2k@gmail.com · Tamil Nadu",
+    "footerNote": "Static personal site · English & தமிழ்"
+  },
+  "home": {
+    "kicker": "Personal archive",
+    "title": "Deniston அந்தோணி",
+    "tamilLead": "இயற்கைக்கும் தமிழுக்கும் ஓர் இல்லம்.",
+    "intro": "I enjoy **building robots, developing creative projects, and exploring technology** to turn ideas into something real. For me, making things is not just about solving problems; it is about curiosity, experimentation, and learning something new along the way.\n\nBeyond technology, I have a deep appreciation for **Tamil poetry and literature**. I write poems in Tamil and collect or create meaningful quotes in both **Tamil and English**, finding beauty in simple words and everyday experiences.\n\nI also care deeply about **nature and the world around us**. Whether it is observing plants, appreciating the outdoors, or working on projects inspired by nature, I believe technology and creativity should exist alongside the natural world.",
+    "tagline": "Robots. Projects. Poems. Nature. Ideas.",
+    "portrait": "images/hero-portrait-deniston.svg",
+    "aboutHeading": "A bilingual home for work and words",
+    "aboutImage": "images/about-workspace-deniston.png",
+    "aboutBio": "Hi, I’m **Deniston Antony** — a robotics enthusiast, creator, and a lover of words and nature.",
+    "aboutLocation": "Tamil Nadu / India",
+    "focusList": "**Resume** — education, experience, skills.\n\n**Projects** — selected work with cover images.\n\n**Quotes** — English and Tamil lines you want to keep.\n\n**Tamil poems** — original or collected poems.\n\n**Nature** — planting, care, and field work.\n\n**Tamil language** — teaching, writing, and preservation."
+  },
+  "resume": {
+    "summary": "Robotics Engineer with hands-on experience in robotics design, product development, and prototyping. Experienced in developing industry-collaborated projects and in-house robotics solutions from concept to prototype, including autonomous drones, assistive robots, medical devices, and agricultural systems. A curious and quick learner with strong problem-solving, teamwork, leadership, and innovation skills, passionate about developing practical real-world engineering solutions.",
+    "headshot": "images/resume-headshot-deniston-02.jpg",
+    "email": "deniston2k@gmail.com",
+    "phone": "+91 88258 54579",
+    "location": "Coimbatore, India",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/deniston-antony-802b48171/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Deniston-Antony"
+      }
+    ],
+    "skills": "",
+    "experience": [],
+    "education": [],
+    "highlights": ""
+  },
+  "projects": {
+    "intro": "Automated extraction and analysis of plant structure from 3D point clouds to identify stems, leaves, and their geometric characteristics.",
+    "items": [
+      {
+        "title": "3D Point Cloud Plant Phenotyping",
+        "label": "Project one",
+        "image": "images/project-cover-one.png",
+        "summary": "Developed a 3D point-cloud-based plant phenotyping pipeline for extracting the structural information of individual plants. The workflow involves point-cloud preprocessing, stem–leaf segmentation, k-NN graph construction, stem centerline extraction, leaf clustering, stem–leaf junction detection, and leaf midrib extraction. The resulting plant skeleton is smoothed and represented as a graph-based plant structure, enabling measurements of plant traits such as stem and leaf geometry for further phenotypic analysis.",
+        "link": ""
+      }
+    ]
+  },
+  "quotes": {
+    "intro": "A page for lines you want to keep. Replace each quote slot with your own words, a source, and a date if you like.",
+    "items": [
+      {
+        "image": "images/quote_01.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_02.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_03.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_04.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_05.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_06.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_07.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_08.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_09.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_010.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_011.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_012.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_013.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_014.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_015.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_016.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_017.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_018.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_019.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_020.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_021.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_022.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      },
+      {
+        "image": "images/quote_023.png",
+        "text": "",
+        "source": "",
+        "lang": "en"
+      }
+    ]
+  },
+  "poems": {
+    "intro": "இந்தக் கவிதைகள் புத்தகங்கள், நல்ல எண்ணங்கள், வாழ்க்கை மற்றும் இயற்கை பற்றி சிந்திக்க வைக்கும் வகையில் அமைந்துள்ளன. எளிய வார்த்தைகளில், வாழ்க்கையின் அழகையும் நல்ல சிந்தனைகளின் முக்கியத்துவத்தையும் சொல்லும் கவிதைகள் இவை.",
+    "items": [
+      {
+        "title": "புத்தகங்களின் சிறப்பு - 01",
+        "image": "",
+        "body": "நீ புத்தகங்களைப் படிக்கத் தொடங்கினால், புத்தகங்கள் உன்னிடம் பேசத் தொடங்கும்.\n\nபுத்தகங்கள் உன்னிடம் பேசத் தொடங்கினால், அவை உன் வாழ்க்கையை மாற்றத் தொடங்கும்.\n\nநீ உன் வாழ்க்கையை மாற்றத் தொடங்கினால், உன் எதிர்காலம் மாறத் தொடங்கும்.\n\nநீ எதிர்காலத்தை மாற்றத் தொடங்கினால், உன் எதிர்காலம் உன்னைப் புத்தகத்தில் எழுதத் தொடங்கும்."
+      },
+      {
+        "title": "உள்ளத்தின் உண்மை - 02",
+        "image": "",
+        "body": "உள்ளத்தால் நல்லதையே செய்தால், மூளை நல்லதையே யோசிக்கும்.\n\nமூளை நல்லதையே யோசித்தால், கண்கள் நல்லதையே பார்க்கும்.\n\nகண்கள் நல்லதையே பார்த்தால், வாய் நல்லதையே பேசும்.\n\nவாய் நல்லதையே பேசினால், காதுகள் நல்லதையே கேட்கும்.\n\nகாதுகள் நல்லதையே கேட்டால், உன் உள்ளம் நல்லதையே செய்யும்."
+      },
+      {
+        "title": "நீரின் தோற்றமும் மறைவும் - 03",
+        "image": "",
+        "body": "நீரின் தோற்றமோ நமக்குத் தெரியவில்லை, ஆனால் நீர் இப்புவியில் உருவாகி இருக்கிறது.\n\nகடல் நீர், மேக நீராக மாறி,\n\nமேக நீர், மழை நீராக மாறி,\n\nமழை நீர், உயிரினங்களுக்கு உயிர் நீராக மாறி,\n\nஉயிர்நீர், இறப்பின் பின் மண்ணோடு மண்ணாக மாறி,\n\nமண்ணில் மக்கி, நீரோடு நீராக மாறி,\n\nஆற்றில் கலந்து, ஆற்று நீராக மாறி,\n\nகடலில் மீண்டும் கடல் நீராக மாறி,\n\nமழையாக இவ்வுலகில் மாறிக்கொண்டே இருக்கிறதே...\n\nநம் உயிர்நீர் - நீர்."
+      }
+    ]
+  },
+  "nature": {
+    "intro": "Describe why nature matters to you — planting, water, trees, soil, teaching outdoors, or care for a local place. Keep this as a living field note.",
+    "heroImage": "images/nature-hero-landscape.svg",
+    "items": [
+      {
+        "label": "Work one",
+        "title": "Nature work title one",
+        "image": "images/nature-work-one.svg",
+        "body": "What you did, where it happened, and what grew from it. Add season and place if you wish."
+      },
+      {
+        "label": "Work two",
+        "title": "Nature work title two",
+        "image": "images/nature-work-two.svg",
+        "body": "What you did, where it happened, and what grew from it. Add season and place if you wish."
+      },
+      {
+        "label": "Work three",
+        "title": "Nature work title three",
+        "image": "images/nature-work-three.svg",
+        "body": "What you did, where it happened, and what grew from it. Add season and place if you wish."
+      }
+    ],
+    "notesHeading": "Field notes",
+    "notes": "Use this longer slot for a journal entry: a walk, a planting day, a river, a tree you return to."
+  },
+  "tamil": {
+    "intro": "தமிழைக் கற்பித்தல், எழுதுதல், பேணுதல், பகிர்தல் — உங்கள் மொழிப் பணியை இங்கே பதிவு செய்யுங்கள்.",
+    "heroImage": "images/tamil-hero-manuscript.svg",
+    "items": [
+      {
+        "label": "Work one",
+        "title": "தமிழ்ப் பணி தலைப்பு ஒன்று",
+        "image": "images/tamil-work-one.svg",
+        "body": "Teaching, a workshop, a reading circle, a dictionary note, or a script practice. Describe the first Tamil-language effort."
+      },
+      {
+        "label": "Work two",
+        "title": "தமிழ்ப் பணி தலைப்பு இரண்டு",
+        "image": "images/tamil-work-two.svg",
+        "body": "Writing, translation, or community work that keeps Tamil in daily use. Describe the second effort."
+      },
+      {
+        "label": "Work three",
+        "title": "தமிழ்ப் பணி தலைப்பு மூன்று",
+        "image": "images/tamil-work-three.svg",
+        "body": "Archiving, publishing, or helping others read and write Tamil. Describe the third effort."
+      }
+    ],
+    "notesHeading": "Why Tamil",
+    "notes": "தமிழ் உங்களுக்கு என்ன பொருள்? இங்கே ஒரு குறுகிய அறிக்கையை எழுதுங்கள் — வீடு, நினைவு, இலக்கியம், எதிர்காலம்."
+  }
+}
