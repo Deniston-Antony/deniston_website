@@ -46,7 +46,7 @@
         "label": "Project one",
         "image": "images/project-cover-one.png",
         "summary": "Developed a 3D point-cloud-based plant phenotyping pipeline for extracting the structural information of individual plants. The workflow involves point-cloud preprocessing, stem–leaf segmentation, k-NN graph construction, stem centerline extraction, leaf clustering, stem–leaf junction detection, and leaf midrib extraction. The resulting plant skeleton is smoothed and represented as a graph-based plant structure, enabling measurements of plant traits such as stem and leaf geometry for further phenotypic analysis.",
-        "link": ""
+        "link": "https://github.com/Deniston-Antony/Maize-plant-organ-level-trait-extraction-using-3D-point-cloud-data.git"
       }
     ]
   },
