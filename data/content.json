@@ -52,7 +52,7 @@
         "label": "So101_Model_Training",
         "title": "SO101 Model Training via a Web Portal",
         "image": "images/mxnbm822-task_give.gif",
-        "summary": "This project is a self-contained lab for learning how a vision-language-action (VLA) policy is built and trained for the low-cost SO-101 robot arm, before any hardware is bought:\n\nUnderstand how the SO-101 simulation model (MuJoCo) behaves: joints, cameras, contacts, grasping;\nTrain a small robot policy from scratch in simulation that maps camera images + a typed sentence → joint commands, on an ordinary desktop GPU within a fixed compute budget;\nMeasure honestly how well it generalises, on sentences, objects and looks it never trained on;\nPrepare the path to a physical SO-101: the same model, controller and safety layer are meant to drive real Feetech servos and USB cameras, and to keep training on the real table by itself.",
+        "summary": "This project is a self-contained lab for learning how a vision-language-action (VLA) policy is built and trained for the low-cost SO-101 robot arm, before any hardware is bought:\n\n- Understand how the SO-101 simulation model (MuJoCo) behaves: joints, cameras, contacts, grasping;\n- Train a small robot policy from scratch in simulation that maps camera images + a typed sentence → joint commands, on an ordinary desktop GPU within a fixed compute budget;\n- Measure honestly how well it generalises, on sentences, objects and looks it never trained on;\n- Prepare the path to a physical SO-101: the same model, controller and safety layer are meant to drive real Feetech servos and USB cameras, and to keep training on the real table by itself.",
         "link": "https://github.com/Deniston-Antony/So101_Model_Training.git"
       }
     ]
