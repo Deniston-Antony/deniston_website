@@ -39,7 +39,7 @@
     "highlights": ""
   },
   "projects": {
-    "intro": "Automated extraction and analysis of plant structure from 3D point clouds to identify stems, leaves, and their geometric characteristics.",
+    "intro": "List of my personal and university projects.",
     "items": [
       {
         "title": "3D Point Cloud Plant Phenotyping",
