@@ -42,6 +42,13 @@
     "intro": "List of my personal and university projects.",
     "items": [
       {
+        "title": "Explainable AI: Why Does a Black-Box Model Say \"Sidewalk\"? (SHAP on SegFormer)",
+        "label": "Explainable AI · 2026",
+        "image": "images/project-xai-shap-sidewalk.jpg",
+        "summary": "**Question:** a vehicle or robot must not confuse road and sidewalk. When the semantic segmentation model SegFormer-B0 labels a pixel \"sidewalk\", does it look at the surface itself, or at the surroundings such as cars, people and buildings? I treated the model as a **black box** (photo in, class scores out) and explained it from the outside with **SHAP**.\n\n**Method:** 30 street photos from ADE20K are cut into 50–100 superpixel patches each. Patches are hidden and the model is asked again, up to 1,000 times per photo, and Permutation SHAP shares out the credit for the mean \"sidewalk\" probability in the sidewalk region. A pilot showed Permutation SHAP is far more stable than Kernel SHAP for the same budget (run-to-run rank correlation 0.84 against 0.62). The result is a heatmap per photo of which patches made the model say \"sidewalk\".\n\n**Findings:**\n• **The surface alone is not enough.** With only the sidewalk visible, the score falls from 0.75 to 0.03–0.06.\n• **The surroundings alone go surprisingly far.** With the sidewalk hidden, the model still gives 0.30–0.39.\n• **The context that matters is close by.** Hiding a 32-pixel strip around the sidewalk drops the score to 0.07. Vehicles and people get only 8% of the credit; the sidewalk (31%), buildings (26%) and road (22%) lead.\n• **The heatmaps can be trusted.** Hiding the top 10% of patches ranked by SHAP costs 0.43 points of score, against 0.06 for random patches, and SHAP wins on all 30 of 30 photos.\n\nThe six-stage pipeline (data, model check, features, SHAP, deletion/insertion tests, surface vs context) is fully reproducible with fixed seeds and unit tests that check SHAP against games with known Shapley values.\n\nSkills: explainable AI (SHAP, LIME), semantic segmentation (SegFormer), PyTorch, Hugging Face, experiment design and evaluation.",
+        "link": "https://github.com/Deniston-Antony/XAI_BlackBoxModel_platform_path_detection"
+      },
+      {
         "title": "Physical AI Hackathon: Language-Driven Robot Arm (MolmoAct2 / MolmoBot)",
         "label": "Physical AI Hackathon · 2026",
         "image": "images/project-phail-robot-arm.gif",
