@@ -42,6 +42,13 @@
     "intro": "List of my personal and university projects.",
     "items": [
       {
+        "title": "Physical AI Hackathon: Language-Driven Robot Arm (MolmoAct2 / MolmoBot)",
+        "label": "Physical AI Hackathon · 2026",
+        "image": "images/project-phail-robot-arm.gif",
+        "summary": "Physical AI Hackathon (PHAIL, Oct–Dec 2026), competing as team **The Risers** on the Positronic platform. The task: control a Franka robot arm from camera images and a plain-English instruction such as \"open the dresser\" or \"put the mug on the plate\". In stage 1 the arm ran 320 episodes in the MolmoSpaces simulator (pick up, pick and place, place next to, open and close), scored as the share finished within the time limit. Stage 2 added RoboLab, a second simulator with 120 table-top tasks. The top 10 teams went on to a finale on a real Franka arm.\n\nI started from the π0.5-DROID baseline at **19.4%**, then tested MolmoAct2, a fine-tuned GR00T N1.7 and MolmoBot. With MolmoBot-Img, fewer flow steps, a \"still arm\" rule and tuned action timing, stage 1 reached **68.4% (219/320)**, 2nd of 33 teams at the time.\n\nFor stage 2 I built a **policy router**: one Docker image holding three vision-language-action models (MolmoBot v3, π0.5 and FLUX), quantised to int8/8-bit so they fit on one 24 GB GPU. The router picks a model for each episode from the camera frame size, the task wording and the arm's start pose. I added a watchdog that resets the arm when π0.5 gets stuck, and ran a study of 16,380 replay videos from the 21 teams above us to find where we lost points. The router reached 2nd of 48 on 19 November and a season best of **0.589 (10th of 68)**. The final entry finished **15th of 66 teams**.\n\nSkills: robot learning, VLA models (π0.5, MolmoBot, FLUX, GR00T), PyTorch/JAX, int8 quantisation, Docker, cloud GPU evaluation, data analysis.",
+        "link": "https://github.com/Deniston-Antony/Physical-AI-Hackathon---MolomoAct2-Robotic-Arm"
+      },
+      {
         "title": "3D Point Cloud Plant Phenotyping",
         "label": "3D Point Cloud Plant Phenotyping",
         "image": "images/project-cover-one.png",
