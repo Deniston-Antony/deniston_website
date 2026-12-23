@@ -97,15 +97,28 @@
       return out + "</div></section>";
     },
     projects: function (c) {
-      var p = c.projects;
-      return hero("Selected work", "Projects", p.intro) + '<section class="section grid-2">' +
-        (p.items || []).map(function (it) {
-          return '<article class="card">' + img(it.image, it.title, "wide") + '<div class="card-body">' +
+      var p = c.projects, items = p.items || [];
+      var table = items.length ? '<section class="section"><div class="project-table-wrap"><table class="project-table">' +
+        '<thead><tr><th scope="col">#</th><th scope="col">Project</th><th scope="col">GitHub</th></tr></thead><tbody>' +
+        items.map(function (it, i) {
+          return "<tr><td>" + (i + 1) + '</td><td><a href="#project-' + (i + 1) + '" data-goto="' + i + '">' + esc(it.title) + "</a></td><td>" +
+            (it.link ? '<a href="' + esc(safeUrl(it.link)) + '" target="_blank" rel="noopener noreferrer">View on GitHub</a>' : "–") + "</td></tr>";
+        }).join("") + "</tbody></table></div></section>" : "";
+      var nav = items.length > 1 ? '<div class="carousel-nav">' +
+        '<button class="carousel-btn" type="button" data-dir="-1" aria-label="Previous project">&#8592;</button>' +
+        '<span class="carousel-count" aria-live="polite"></span>' +
+        '<button class="carousel-btn" type="button" data-dir="1" aria-label="Next project">&#8594;</button></div>' : "";
+      return hero("Selected work", "Projects", p.intro) + table +
+        '<section class="section carousel" aria-roledescription="carousel" aria-label="Projects">' + nav +
+        '<div class="carousel-track" tabindex="0">' +
+        items.map(function (it, i) {
+          return '<article class="card carousel-item" id="project-' + (i + 1) + '" aria-roledescription="slide" aria-label="' + (i + 1) + " of " + items.length + '">' +
+            img(it.image, it.title, "wide") + '<div class="card-body">' +
             (it.label ? '<p class="meta">' + esc(it.label) + "</p>" : "") + "<h3>" + esc(it.title) + "</h3>" +
             paras(it.summary) +
             (it.link ? '<p><a class="btn btn-ghost" href="' + esc(safeUrl(it.link)) + '" target="_blank" rel="noopener noreferrer">View project</a></p>' : "") +
             "</div></article>";
-        }).join("") + "</section>";
+        }).join("") + "</div></section>";
     },
     quotes: function (c) {
       var q = c.quotes, items = q.items || [];
@@ -160,6 +173,54 @@
     });
   }
 
+  function bindCarousel() {
+    var track = document.querySelector(".carousel-track");
+    if (!track) return;
+    var items = track.querySelectorAll(".carousel-item");
+    var count = document.querySelector(".carousel-count");
+    var btns = document.querySelectorAll(".carousel-btn");
+    function current() {
+      var best = 0, d = Infinity;
+      items.forEach(function (el, i) {
+        var x = Math.abs(el.offsetLeft - track.offsetLeft - track.scrollLeft);
+        if (x < d) { d = x; best = i; }
+      });
+      return best;
+    }
+    function perView() {
+      return items.length ? Math.max(1, Math.round(track.clientWidth / items[0].offsetWidth)) : 1;
+    }
+    function go(i) {
+      i = Math.max(0, Math.min(items.length - 1, i));
+      track.scrollTo({ left: items[i].offsetLeft - track.offsetLeft, behavior: "smooth" });
+    }
+    function update() {
+      var i = current(), n = perView(), last = Math.min(items.length, i + n);
+      if (count) count.textContent = (n > 1 && last > i + 1 ? (i + 1) + "–" + last : (i + 1)) + " / " + items.length;
+      btns.forEach(function (b) {
+        b.disabled = b.getAttribute("data-dir") === "-1" ? i <= 0 : track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+      });
+    }
+    btns.forEach(function (b) {
+      b.addEventListener("click", function () { go(current() + Number(b.getAttribute("data-dir"))); });
+    });
+    track.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { e.preventDefault(); go(current() + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(current() - 1); }
+    });
+    document.querySelectorAll("[data-goto]").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        track.closest(".carousel").scrollIntoView({ behavior: "smooth", block: "start" });
+        go(Number(a.getAttribute("data-goto")));
+      });
+    });
+    var t;
+    track.addEventListener("scroll", function () { clearTimeout(t); t = setTimeout(update, 60); });
+    window.addEventListener("resize", update);
+    update();
+  }
+
   var page = document.body.getAttribute("data-page");
   var main = document.getElementById("main");
   if (!page || !pages[page] || !main) return;
@@ -171,6 +232,7 @@
       var s = c.site || {}, f = document.querySelector(".footer-inner");
       if (f) f.innerHTML = "<div><strong>" + esc(s.footerName) + "</strong><p>" + esc(s.footerLine) + "</p></div><p>" + esc(s.footerNote) + "</p>";
       bindFilters();
+      bindCarousel();
     })
     .catch(function () {
       main.innerHTML = '<section class="page-hero"><p>Could not load content. If you opened this file directly, run start-server.bat (or any local web server) instead.</p></section>';

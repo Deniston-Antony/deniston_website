@@ -539,6 +539,137 @@ blockquote {
   display: none !important;
 }
 
+/* Projects: summary table + one-row slider */
+.project-table-wrap {
+  overflow-x: auto;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.project-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.98rem;
+}
+
+.project-table th,
+.project-table td {
+  text-align: left;
+  padding: 0.8rem 1.1rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.project-table th {
+  color: var(--moss);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: var(--parchment);
+}
+
+.project-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.project-table td:first-child {
+  width: 2.5rem;
+  color: var(--ink-soft);
+}
+
+.project-table td:last-child {
+  white-space: nowrap;
+}
+
+.project-table a {
+  color: var(--leaf);
+  font-weight: 600;
+}
+
+.carousel-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+}
+
+.carousel-count {
+  min-width: 4.5rem;
+  text-align: center;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.carousel-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--cream);
+  color: var(--leaf);
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: background 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+}
+
+.carousel-btn:hover:not(:disabled) {
+  background: var(--leaf);
+  color: var(--cream);
+}
+
+.carousel-btn:focus-visible,
+.carousel-track:focus-visible {
+  outline: 2px solid var(--clay);
+  outline-offset: 3px;
+}
+
+.carousel-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 1.2rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 0.25rem 0.25rem 1.5rem;
+  scrollbar-width: thin;
+}
+
+.carousel-item {
+  flex: 0 0 calc((100% - 1.2rem) / 2);
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+}
+
+.carousel-item .img-slot.wide,
+.carousel-item .img-slot img {
+  min-height: 0;
+}
+
+.carousel-item .img-slot {
+  aspect-ratio: 16 / 9;
+  background: var(--parchment);
+}
+
+.carousel-item .img-slot img {
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .carousel-item {
+    flex-basis: 100%;
+  }
+}
+
 @media (max-width: 900px) {
   .hero,
   .resume-layout,
