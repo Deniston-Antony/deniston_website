@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4ead8"/><stop offset="1" stop-color="#e3d5b9"/></linearGradient>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b65a32"/></marker></defs>
+<rect width="1600" height="900" fill="url(#g)"/>
+<text x="800" y="92" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#1c1712">Offline AI Note-Taking App</text>
+<text x="800" y="136" text-anchor="middle" font-family="'Trebuchet MS', Arial, sans-serif" font-size="24" fill="#4e7a5c">Lectures in, study material out · runs fully on your own GPU</text>
+<rect x="70" y="200" width="380" height="120" rx="16" fill="#fbf6ec" stroke="#234536" stroke-width="2"/><text x="94" y="256.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c1712">Audio</text><text x="94" y="286.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="18" fill="#5a4d3e">record or upload</text>
+<rect x="70" y="360" width="380" height="120" rx="16" fill="#fbf6ec" stroke="#234536" stroke-width="2"/><text x="94" y="416.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c1712">Video</text><text x="94" y="446.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="18" fill="#5a4d3e">mp4 · mkv · mov · webm</text>
+<rect x="70" y="520" width="380" height="120" rx="16" fill="#fbf6ec" stroke="#234536" stroke-width="2"/><text x="94" y="576.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c1712">YouTube</text><text x="94" y="606.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="18" fill="#5a4d3e">paste a link</text>
+<rect x="70" y="680" width="380" height="120" rx="16" fill="#fbf6ec" stroke="#234536" stroke-width="2"/><text x="94" y="736.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c1712">PDF slides</text><text x="94" y="766.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="18" fill="#5a4d3e">lecture deck</text>
+<rect x="1150" y="200" width="380" height="120" rx="16" fill="#fbf6ec" stroke="#234536" stroke-width="2"/><text x="1174" y="256.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c1712">Study notes</text><text x="1174" y="286.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="18" fill="#5a4d3e">short · medium · long</text>
+<rect x="1150" y="360" width="380" height="120" rx="16" fill="#fbf6ec" stroke="#234536" stroke-width="2"/><text x="1174" y="416.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c1712">Exam questions</text><text x="1174" y="446.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="18" fill="#5a4d3e">MCQ · short · long</text>
+<rect x="1150" y="520" width="380" height="120" rx="16" fill="#fbf6ec" stroke="#234536" stroke-width="2"/><text x="1174" y="576.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c1712">Python Lab</text><text x="1174" y="606.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="18" fill="#5a4d3e">runnable scripts</text>
+<rect x="1150" y="680" width="380" height="120" rx="16" fill="#fbf6ec" stroke="#234536" stroke-width="2"/><text x="1174" y="736.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c1712">Export</text><text x="1174" y="766.0" font-family="'Trebuchet MS', Arial, sans-serif" font-size="18" fill="#5a4d3e">Markdown · HTML</text>
+<rect x="570" y="230" width="460" height="540" rx="24" fill="#234536"/>
+<text x="800" y="290" text-anchor="middle" font-family="'Trebuchet MS', Arial, sans-serif" font-size="20" letter-spacing="3" fill="#b8923a">RUNS LOCALLY</text>
+<text x="800" y="335" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#fbf6ec">Local AI pipeline</text>
+<rect x="600" y="380" width="400" height="76" rx="12" fill="#2f5a46"/>
+<text x="622" y="413" font-family="'Trebuchet MS', Arial, sans-serif" font-size="22" font-weight="700" fill="#fbf6ec">Whisper large-v3-turbo</text>
+<text x="622" y="440" font-family="'Trebuchet MS', Arial, sans-serif" font-size="17" fill="#cfdccf">speech → text</text>
+<rect x="600" y="472" width="400" height="76" rx="12" fill="#2f5a46"/>
+<text x="622" y="505" font-family="'Trebuchet MS', Arial, sans-serif" font-size="22" font-weight="700" fill="#fbf6ec">Qwen3 14B</text>
+<text x="622" y="532" font-family="'Trebuchet MS', Arial, sans-serif" font-size="17" fill="#cfdccf">notes · questions · code</text>
+<rect x="600" y="564" width="400" height="76" rx="12" fill="#2f5a46"/>
+<text x="622" y="597" font-family="'Trebuchet MS', Arial, sans-serif" font-size="22" font-weight="700" fill="#fbf6ec">Qwen2.5-VL 7B</text>
+<text x="622" y="624" font-family="'Trebuchet MS', Arial, sans-serif" font-size="17" fill="#cfdccf">slides &amp; video frames</text>
+<rect x="600" y="656" width="400" height="76" rx="12" fill="#2f5a46"/>
+<text x="622" y="689" font-family="'Trebuchet MS', Arial, sans-serif" font-size="22" font-weight="700" fill="#fbf6ec">nomic-embed-text</text>
+<text x="622" y="716" font-family="'Trebuchet MS', Arial, sans-serif" font-size="17" fill="#cfdccf">match speech to slides</text>
+<path d="M455,260 C520,260 510,420 565,420" fill="none" stroke="#b65a32" stroke-width="3" marker-end="url(#a)"/>
+<path d="M1035,420 C1090,420 1080,260 1145,260" fill="none" stroke="#b65a32" stroke-width="3" marker-end="url(#a)"/>
+<path d="M455,420 C520,420 510,473 565,473" fill="none" stroke="#b65a32" stroke-width="3" marker-end="url(#a)"/>
+<path d="M1035,473 C1090,473 1080,420 1145,420" fill="none" stroke="#b65a32" stroke-width="3" marker-end="url(#a)"/>
+<path d="M455,580 C520,580 510,527 565,527" fill="none" stroke="#b65a32" stroke-width="3" marker-end="url(#a)"/>
+<path d="M1035,527 C1090,527 1080,580 1145,580" fill="none" stroke="#b65a32" stroke-width="3" marker-end="url(#a)"/>
+<path d="M455,740 C520,740 510,580 565,580" fill="none" stroke="#b65a32" stroke-width="3" marker-end="url(#a)"/>
+<path d="M1035,580 C1090,580 1080,740 1145,740" fill="none" stroke="#b65a32" stroke-width="3" marker-end="url(#a)"/>
+<text x="800" y="855" text-anchor="middle" font-family="'Trebuchet MS', Arial, sans-serif" font-size="19" fill="#5a4d3e">Streamlit UI · Ollama · faster-whisper · background jobs with progress, cancel &amp; resume</text>
+</svg>

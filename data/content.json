@@ -49,6 +49,13 @@
         "link": "https://github.com/Deniston-Antony/Physical-AI-Hackathon---MolomoAct2-Robotic-Arm"
       },
       {
+        "title": "Offline AI Note-Taking App: Lectures to Notes, Quizzes and Code",
+        "label": "AI Study Tool · 2026",
+        "image": "images/project-notetaking-app.svg",
+        "summary": "A desktop app that turns lectures into ready-to-study material, running **fully offline** with open-source AI models on my own GPU. Only downloading a YouTube video needs the internet.\n\n**Inputs:** record audio in the browser, upload audio or video (10+ formats such as mp3, wav, m4a, mp4, mkv, mov), paste a YouTube link, and/or upload the lecture PDF. When both speech and slides are given, the app matches each part of the talk to the slide it is about.\n\n**Outputs for every section:** short, medium and long explanations, key points and key terms, slide pictures or video screenshots, and references to slide numbers and clickable video timestamps. It also writes exam questions (multiple choice with instant checking, short and long answers with model answers). A **Python Lab** gives a runnable script for each section with a line-by-line explanation; generated scripts are test-run and fixed automatically. Notes export to Markdown, HTML/PDF and the transcript.\n\n**How it works:** Whisper large-v3-turbo turns speech into text, Qwen3 14B writes the notes, questions and code, Qwen2.5-VL 7B reads slides and video frames, and nomic-embed-text matches speech to slides, all served locally through Ollama behind a Streamlit UI. Lectures are generated in the background with live progress, time-left estimate, cancel and resume, and can be organised into folders.\n\n**Tested:** all 15 audio/video formats and 10 input combinations on a real 74-minute, 64-slide lecture. On an RTX 4070 a full lecture takes about 12–21 minutes, depending on the inputs.\n\nSkills: local LLMs (Ollama, Qwen3, Qwen2.5-VL), speech recognition (Whisper), embeddings and retrieval, Python, Streamlit, end-to-end testing.",
+        "link": "https://github.com/Deniston-Antony/NoteTakingApp"
+      },
+      {
         "title": "3D Point Cloud Plant Phenotyping",
         "label": "3D Point Cloud Plant Phenotyping",
         "image": "images/project-cover-one.png",
