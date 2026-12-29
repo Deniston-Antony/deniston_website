@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4ead8"/><stop offset="1" stop-color="#e3d5b9"/></linearGradient>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b65a32"/></marker></defs>
+<rect width="1600" height="900" fill="url(#g)"/>
+<text x="800" y="100" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700" fill="#1c1712">RoboTester</text>
+<text x="800" y="148" text-anchor="middle" font-family="'Trebuchet MS', Arial, sans-serif" font-size="26" fill="#4e7a5c">Test, score and compare the Dream-1 robot model in a MuJoCo simulator</text>
+<rect x="90" y="230" width="440" height="170" rx="18" fill="#fbf6ec" stroke="#234536" stroke-width="2"/>
+<text x="118" y="292" font-family="'Trebuchet MS', Arial, sans-serif" font-size="30" font-weight="700" fill="#1c1712">1  Set up the scene</text>
+<text x="118" y="334" font-family="'Trebuchet MS', Arial, sans-serif" font-size="21" fill="#5a4d3e">6 scene styles · drag, rotate,</text>
+<text x="118" y="364" font-family="'Trebuchet MS', Arial, sans-serif" font-size="21" fill="#5a4d3e">shuffle · import STL meshes</text>
+<rect x="580" y="230" width="440" height="170" rx="18" fill="#fbf6ec" stroke="#234536" stroke-width="2"/>
+<text x="608" y="292" font-family="'Trebuchet MS', Arial, sans-serif" font-size="30" font-weight="700" fill="#1c1712">2  Write tasks</text>
+<text x="608" y="334" font-family="'Trebuchet MS', Arial, sans-serif" font-size="21" fill="#5a4d3e">plain English, e.g.</text>
+<text x="608" y="364" font-family="'Trebuchet MS', Arial, sans-serif" font-size="21" fill="#5a4d3e">“put apple into the bowl”</text>
+<rect x="1070" y="230" width="440" height="170" rx="18" fill="#fbf6ec" stroke="#234536" stroke-width="2"/>
+<text x="1098" y="292" font-family="'Trebuchet MS', Arial, sans-serif" font-size="30" font-weight="700" fill="#1c1712">3  Run Dream-1</text>
+<text x="1098" y="334" font-family="'Trebuchet MS', Arial, sans-serif" font-size="21" fill="#5a4d3e">up to 9 runs at once in</text>
+<text x="1098" y="364" font-family="'Trebuchet MS', Arial, sans-serif" font-size="21" fill="#5a4d3e">MuJoCo · live 3D + wrist cameras</text>
+<rect x="1070" y="540" width="440" height="170" rx="18" fill="#fbf6ec" stroke="#234536" stroke-width="2"/>
+<text x="1098" y="602" font-family="'Trebuchet MS', Arial, sans-serif" font-size="30" font-weight="700" fill="#1c1712">4  Judge the video</text>
+<text x="1098" y="644" font-family="'Trebuchet MS', Arial, sans-serif" font-size="21" fill="#5a4d3e">free Offline judge (OWLv2)</text>
+<text x="1098" y="674" font-family="'Trebuchet MS', Arial, sans-serif" font-size="21" fill="#5a4d3e">or optional Claude judge</text>
+<rect x="580" y="540" width="440" height="170" rx="18" fill="#234536" stroke="#234536" stroke-width="2"/>
+<text x="608" y="602" font-family="'Trebuchet MS', Arial, sans-serif" font-size="30" font-weight="700" fill="#fbf6ec">5  Score 0–100</text>
+<text x="608" y="644" font-family="'Trebuchet MS', Arial, sans-serif" font-size="21" fill="#e3d5b9">goal, placement, scene,</text>
+<text x="608" y="674" font-family="'Trebuchet MS', Arial, sans-serif" font-size="21" fill="#e3d5b9">interaction, efficiency</text>
+<rect x="90" y="540" width="440" height="170" rx="18" fill="#fbf6ec" stroke="#234536" stroke-width="2"/>
+<text x="118" y="602" font-family="'Trebuchet MS', Arial, sans-serif" font-size="30" font-weight="700" fill="#1c1712">6  Test suggestions</text>
+<text x="118" y="644" font-family="'Trebuchet MS', Arial, sans-serif" font-size="21" fill="#5a4d3e">one-change tests + controls</text>
+<text x="118" y="674" font-family="'Trebuchet MS', Arial, sans-serif" font-size="21" fill="#5a4d3e">before/after graph</text>
+<line x1="538" y1="315" x2="570" y2="315" stroke="#b65a32" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<line x1="1028" y1="315" x2="1060" y2="315" stroke="#b65a32" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<line x1="1290.0" y1="408" x2="1290.0" y2="530" stroke="#b65a32" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<line x1="1062" y1="625" x2="1030" y2="625" stroke="#b65a32" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<line x1="572" y1="625" x2="540" y2="625" stroke="#b65a32" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<text x="800" y="800" text-anchor="middle" font-family="'Trebuchet MS', Arial, sans-serif" font-size="22" fill="#5a4d3e">React + TypeScript website · FastAPI backend · benchmark history, reports and combined videos</text>
+<text x="800" y="840" text-anchor="middle" font-family="'Trebuchet MS', Arial, sans-serif" font-size="22" fill="#b65a32">Team 7 · Dream Labs Hacklab Berlin</text>
+</svg>

@@ -42,6 +42,14 @@
     "intro": "List of my personal and university projects.",
     "items": [
       {
+        "label": "Dream Labs Hacklab Berlin · 2026",
+        "title": "RoboTester: Testing and Scoring the Dream-1 Robot Model in Simulation",
+        "image": "images/project-robotester.svg",
+        "summary": "A website for **testing, scoring and comparing the Dream-1 robot model** in a MuJoCo simulator, built by **Team 7 at Dream Labs Hacklab Berlin**. You set up a tabletop scene, give Dream-1 tasks in plain English, watch up to 9 runs live, and get scored reports. RoboTester can then test its own suggestions and show what changed before and after.\n\n**What it does:**\n• **Scene setup:** six scene styles, shuffling, saved layouts, added blocks and imported STL meshes; objects can be dragged, rotated and marked Movable or Fixed.\n• **Parallel Dream-1 runs:** several tasks across shared scenes, up to 9 runs at once, with overhead, wrist and rotatable 3D cameras, a timer and a Dream-1 request log for every run. The same scene number uses the same object layout for every task, so comparisons are fair.\n• **Scoring:** a 0–100 score from simulator evidence: goal completion (40), correct object and placement (20), scene preservation (15), interaction quality (15) and efficiency (10), with outcomes from Success to Unsafe.\n• **Video judges:** a free Offline judge (OWLv2) by default, with an optional Claude judge that returns Pass, Fail or Unsure with a reason.\n• **Reports and benchmarks:** named benchmark history, combined videos, task and scene comparisons, and recommendations based on each run.\n• **Suggestion testing:** one-change tests from a failed run's saved scene, run against unchanged controls, with a before/after graph.\n\n**My part:** the website and simulator integration, including the live MuJoCo stream, scene editing, STL import and run timers. Team: Deniston, Umair (evaluation, reports and video judge) and Ashiq (robot, CLI and execution).\n\nSkills: robot simulation (MuJoCo), vision-language-action model evaluation, React and TypeScript, FastAPI, WebSockets, experiment design.",
+        "link": "https://github.com/Deniston-Antony/Team7_DreamLabs_Hacklab_Berlin",
+        "demo": ""
+      },
+      {
         "title": "Explainable AI: Why Does a Black-Box Model Say \"Sidewalk\"? (SHAP on SegFormer)",
         "label": "Explainable AI · 2026",
         "image": "images/project-xai-shap-sidewalk.jpg",
