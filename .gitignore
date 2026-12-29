@@ -2,3 +2,7 @@ Deniston Images/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Never publish: notes/secrets kept beside the site
+website.txt
+github_pat_*/

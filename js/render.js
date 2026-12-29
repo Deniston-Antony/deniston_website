@@ -99,10 +99,11 @@
     projects: function (c) {
       var p = c.projects, items = p.items || [];
       var table = items.length ? '<section class="section"><div class="project-table-wrap"><table class="project-table">' +
-        '<thead><tr><th scope="col">#</th><th scope="col">Project</th><th scope="col">GitHub</th></tr></thead><tbody>' +
+        '<thead><tr><th scope="col">#</th><th scope="col">Project</th><th scope="col">Links</th></tr></thead><tbody>' +
         items.map(function (it, i) {
           return "<tr><td>" + (i + 1) + '</td><td><a href="#project-' + (i + 1) + '" data-goto="' + i + '">' + esc(it.title) + "</a></td><td>" +
-            (it.link ? '<a href="' + esc(safeUrl(it.link)) + '" target="_blank" rel="noopener noreferrer">View on GitHub</a>' : "–") + "</td></tr>";
+            (it.link ? '<a href="' + esc(safeUrl(it.link)) + '" target="_blank" rel="noopener noreferrer">View on GitHub</a>' : "–") +
+            (it.demo ? ' · <a href="' + esc(safeUrl(it.demo)) + '" target="_blank" rel="noopener noreferrer">Live demo</a>' : "") + "</td></tr>";
         }).join("") + "</tbody></table></div></section>" : "";
       var nav = items.length > 1 ? '<div class="carousel-nav">' +
         '<button class="carousel-btn" type="button" data-dir="-1" aria-label="Previous project">&#8592;</button>' +
@@ -116,7 +117,9 @@
             img(it.image, it.title, "wide") + '<div class="card-body">' +
             (it.label ? '<p class="meta">' + esc(it.label) + "</p>" : "") + "<h3>" + esc(it.title) + "</h3>" +
             paras(it.summary) +
-            (it.link ? '<p><a class="btn btn-ghost" href="' + esc(safeUrl(it.link)) + '" target="_blank" rel="noopener noreferrer">View project</a></p>' : "") +
+            (it.link || it.demo ? '<p class="actions">' +
+              (it.demo ? '<a class="btn btn-primary" href="' + esc(safeUrl(it.demo)) + '" target="_blank" rel="noopener noreferrer">Try the live demo</a>' : "") +
+              (it.link ? '<a class="btn btn-ghost" href="' + esc(safeUrl(it.link)) + '" target="_blank" rel="noopener noreferrer">View project</a>' : "") + "</p>" : "") +
             "</div></article>";
         }).join("") + "</div></section>";
     },
