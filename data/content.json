@@ -42,6 +42,14 @@
     "intro": "List of my personal and university projects.",
     "items": [
       {
+        "label": "Client Project · Computer Vision · 2026",
+        "title": "Image Sorter: Sorting Photos by People and Photo Quality (Client Project)",
+        "image": "images/project-image-sorter.svg",
+        "summary": "**Client project.** I built this tool **for a client** who needed to sort large photo collections automatically, by who is in each photo and whether it is a good shot of them. It runs locally on a computer, from a simple desktop window (choose a folder, press Start) or from the command line, and the original photos are never changed.\n\n**What it does:**\n• **Face / no-face sorting:** detects every face in a photo, including group photos (58 faces in the demo class photo). Overlapping multi-scale tiles roughly doubled the faces found in a crowd stress test (50 → 118). Unreadable files go to their own folder, so nothing is silently lost.\n• **People sorting:** finds people by body with **YOLO pose**, so someone turned away still counts, and files each photo as solo, couple, small group or large group, ignoring small bystanders in the background.\n• **Photo quality:** checks each main subject's face with **MediaPipe** for closed eyes, a turned-away head or a face that isn't visible, and files the photo as **good**, **review** or **bad**. Group photos use a fair rule (bad only once a third of the subjects clearly fail), with a lenient mode for wedding candids.\n• **Similar photos and artwork:** uses **CLIP** to group near-identical shots and mark the best one in each group, and to separate paintings, drawings and statues from real photos.\n• **Reports:** a report.csv with every photo's category, verdict, reason and scores, plus contact sheets for checking results at a glance.\n\n**Built to be safe and practical:** face **detection only, never face recognition** (no identity, age, gender or emotion). Results are cached, so an interrupted run resumes where it stopped and re-sorting with new thresholds takes seconds. Photos can optionally be moved instead of copied, with a one-command restore. Covered by a pytest test suite, with optional GPU (CUDA) acceleration.\n\nSkills: computer vision, Python, OpenCV (YuNet face detection), YOLO pose estimation, MediaPipe, CLIP embeddings, desktop GUI (Tkinter), testing, client delivery.",
+        "link": "https://github.com/Deniston-Antony/Image_sorter",
+        "demo": ""
+      },
+      {
         "label": "Full-Stack Web App · 2026",
         "title": "FamilyChat: A Real-Time Family Chat Web App",
         "image": "images/project-familychat.svg",
