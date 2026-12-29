@@ -116,10 +116,10 @@
           return '<article class="card carousel-item" id="project-' + (i + 1) + '" aria-roledescription="slide" aria-label="' + (i + 1) + " of " + items.length + '">' +
             img(it.image, it.title, "wide") + '<div class="card-body">' +
             (it.label ? '<p class="meta">' + esc(it.label) + "</p>" : "") + "<h3>" + esc(it.title) + "</h3>" +
-            paras(it.summary) +
             (it.link || it.demo ? '<p class="actions">' +
               (it.demo ? '<a class="btn btn-primary" href="' + esc(safeUrl(it.demo)) + '" target="_blank" rel="noopener noreferrer">Try the live demo</a>' : "") +
               (it.link ? '<a class="btn btn-ghost" href="' + esc(safeUrl(it.link)) + '" target="_blank" rel="noopener noreferrer">View project</a>' : "") + "</p>" : "") +
+            paras(it.summary) +
             "</div></article>";
         }).join("") + "</div></section>";
     },
