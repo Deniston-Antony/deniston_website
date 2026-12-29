@@ -42,6 +42,14 @@
     "intro": "List of my personal and university projects.",
     "items": [
       {
+        "label": "Full-Stack Web App · 2026",
+        "title": "FamilyChat: A Real-Time Family Chat Web App",
+        "image": "images/project-familychat.svg",
+        "summary": "**FamilyChat** is a real-time chat web app for family and friends, built with **Next.js 15** and **TypeScript**. People register, add each other as friends, and chat one-to-one or in groups, with messages arriving instantly through **Socket.IO**.\n\n**Features:**\n• **Real-time messaging:** instant messages with typing indicators and read receipts; emoji picker, edit, delete and copy; Enter to send, Shift+Enter for a new line.\n• **Friends and groups:** send, accept, reject and cancel friend requests; search people by username or name; create group chats and add members.\n• **Online presence:** live online/offline status with \"last seen\" times, plus notifications for new messages and friend requests.\n• **Profiles and settings:** profile picture, bio, password and theme, with a system-aware dark/light mode and a responsive three-column layout that adapts to mobile.\n• **Security:** NextAuth sign-in with optional **two-factor authentication** (authenticator app + QR code), bcrypt password hashing, Zod validation on every API input, protected routes and login rate limiting.\n\n**How it is built:** one custom Node.js server runs both Next.js and Socket.IO. Data lives in **PostgreSQL** through the **Prisma** ORM (users, friend requests, friendships, conversations, participants and messages), with profile pictures stored in Supabase. GitHub Actions checks linting, formatting and the production build on every push, and the app is set up to deploy on Render or Railway.\n\nSkills: full-stack web development, Next.js and React, TypeScript, WebSockets (Socket.IO), PostgreSQL and Prisma, authentication and security, Tailwind CSS, CI/CD.",
+        "link": "https://github.com/Deniston-Antony/Family_web_app",
+        "demo": ""
+      },
+      {
         "label": "Dream Labs Hacklab Berlin · 2026",
         "title": "RoboTester: Testing and Scoring the Dream-1 Robot Model in Simulation",
         "image": "images/project-robotester.svg",

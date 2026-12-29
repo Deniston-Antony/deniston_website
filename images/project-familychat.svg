@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4ead8"/><stop offset="1" stop-color="#e3d5b9"/></linearGradient>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b65a32"/></marker></defs>
+<rect width="1600" height="900" fill="url(#g)"/>
+<text x="800" y="96" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#1c1712">FamilyChat</text>
+<text x="800" y="142" text-anchor="middle" font-family="'Trebuchet MS', Arial, sans-serif" font-size="25" fill="#4e7a5c">A real-time chat web app for family and friends</text>
+<rect x="80" y="190" width="760" height="620" rx="22" fill="#fbf6ec" stroke="#234536" stroke-width="2"/>
+<rect x="80" y="190" width="230" height="620" rx="22" fill="#234536"/><rect x="290" y="190" width="20" height="620" fill="#234536"/>
+<text x="108" y="240" font-family="'Trebuchet MS', Arial, sans-serif" font-size="22" font-weight="700" fill="#fbf6ec">Chats</text>
+<rect x="96" y="262" width="198" height="80" rx="12" fill="#2f5a47"/>
+<circle cx="132" cy="302" r="22" fill="#e3d5b9"/>
+<circle cx="149" cy="319" r="7" fill="#7fc48f" stroke="#234536" stroke-width="2"/>
+<text x="166" y="298" font-family="'Trebuchet MS', Arial, sans-serif" font-size="19" font-weight="700" fill="#fbf6ec">Amma</text>
+<text x="166" y="322" font-family="'Trebuchet MS', Arial, sans-serif" font-size="15" fill="#c9d8cc">online</text>
+<circle cx="132" cy="394" r="22" fill="#e3d5b9"/>
+<text x="166" y="390" font-family="'Trebuchet MS', Arial, sans-serif" font-size="19" font-weight="700" fill="#fbf6ec">Family group</text>
+<text x="166" y="414" font-family="'Trebuchet MS', Arial, sans-serif" font-size="15" fill="#c9d8cc">3 members</text>
+<circle cx="132" cy="486" r="22" fill="#e3d5b9"/>
+<text x="166" y="482" font-family="'Trebuchet MS', Arial, sans-serif" font-size="19" font-weight="700" fill="#fbf6ec">Appa</text>
+<text x="166" y="506" font-family="'Trebuchet MS', Arial, sans-serif" font-size="15" fill="#c9d8cc">last seen 9:40</text>
+<circle cx="132" cy="578" r="22" fill="#e3d5b9"/>
+<circle cx="149" cy="595" r="7" fill="#7fc48f" stroke="#234536" stroke-width="2"/>
+<text x="166" y="574" font-family="'Trebuchet MS', Arial, sans-serif" font-size="19" font-weight="700" fill="#fbf6ec">Anna</text>
+<text x="166" y="598" font-family="'Trebuchet MS', Arial, sans-serif" font-size="15" fill="#c9d8cc">online</text>
+<text x="340" y="242" font-family="'Trebuchet MS', Arial, sans-serif" font-size="24" font-weight="700" fill="#1c1712">Amma</text>
+<text x="340" y="268" font-family="'Trebuchet MS', Arial, sans-serif" font-size="16" fill="#4e7a5c">● online</text>
+<line x1="330" y1="290" x2="820" y2="290" stroke="#d9ccb0" stroke-width="2"/>
+<rect x="340" y="320" width="304" height="54" rx="18" fill="#efe4cf"/>
+<text x="360" y="355" font-family="'Trebuchet MS', Arial, sans-serif" font-size="20" fill="#1c1712">Dinner at 8 tonight? 🍲</text>
+<rect x="484" y="400" width="316" height="54" rx="18" fill="#b65a32"/>
+<text x="504" y="435" font-family="'Trebuchet MS', Arial, sans-serif" font-size="20" fill="#fff">Yes! I'll bring dessert</text>
+<text x="794" y="476" text-anchor="end" font-family="'Trebuchet MS', Arial, sans-serif" font-size="14" fill="#6b5e4f">✓✓ read</text>
+<rect x="340" y="480" width="292" height="54" rx="18" fill="#efe4cf"/>
+<text x="360" y="515" font-family="'Trebuchet MS', Arial, sans-serif" font-size="20" fill="#1c1712">Perfect, see you soon</text>
+<rect x="628" y="560" width="172" height="54" rx="18" fill="#b65a32"/>
+<text x="648" y="595" font-family="'Trebuchet MS', Arial, sans-serif" font-size="20" fill="#fff">On my way 🚗</text>
+<text x="794" y="636" text-anchor="end" font-family="'Trebuchet MS', Arial, sans-serif" font-size="14" fill="#6b5e4f">✓✓ read</text>
+<text x="340" y="672" font-family="'Trebuchet MS', Arial, sans-serif" font-size="16" font-style="italic" fill="#6b5e4f">Amma is typing…</text>
+<rect x="330" y="700" width="490" height="80" rx="16" fill="#fff" stroke="#d9ccb0" stroke-width="2"/>
+<text x="352" y="748" font-family="'Trebuchet MS', Arial, sans-serif" font-size="19" fill="#9a8c78">Type a message  😊</text>
+<circle cx="782" cy="740" r="24" fill="#234536"/><path d="M772,730 L796,740 L772,750 L776,740 z" fill="#fbf6ec"/>
+<rect x="920" y="200" width="600" height="120" rx="18" fill="#fbf6ec" stroke="#234536" stroke-width="2"/>
+<text x="948" y="252" font-family="'Trebuchet MS', Arial, sans-serif" font-size="28" font-weight="700" fill="#1c1712">Next.js 15 + React</text>
+<text x="948" y="290" font-family="'Trebuchet MS', Arial, sans-serif" font-size="20" fill="#5a4d3e">TypeScript · Tailwind · dark/light mode</text>
+<line x1="1220" y1="326" x2="1220" y2="350" stroke="#b65a32" stroke-width="4"/>
+<rect x="920" y="355" width="600" height="120" rx="18" fill="#234536" stroke="#234536" stroke-width="2"/>
+<text x="948" y="407" font-family="'Trebuchet MS', Arial, sans-serif" font-size="28" font-weight="700" fill="#fbf6ec">Node server + Socket.IO</text>
+<text x="948" y="445" font-family="'Trebuchet MS', Arial, sans-serif" font-size="20" fill="#e3d5b9">live messages · typing · read receipts</text>
+<line x1="1220" y1="481" x2="1220" y2="505" stroke="#b65a32" stroke-width="4"/>
+<rect x="920" y="510" width="600" height="120" rx="18" fill="#fbf6ec" stroke="#234536" stroke-width="2"/>
+<text x="948" y="562" font-family="'Trebuchet MS', Arial, sans-serif" font-size="28" font-weight="700" fill="#1c1712">NextAuth + 2FA</text>
+<text x="948" y="600" font-family="'Trebuchet MS', Arial, sans-serif" font-size="20" fill="#5a4d3e">bcrypt · Zod · login rate limiting</text>
+<line x1="1220" y1="636" x2="1220" y2="660" stroke="#b65a32" stroke-width="4"/>
+<rect x="920" y="665" width="600" height="120" rx="18" fill="#fbf6ec" stroke="#234536" stroke-width="2"/>
+<text x="948" y="717" font-family="'Trebuchet MS', Arial, sans-serif" font-size="28" font-weight="700" fill="#1c1712">PostgreSQL + Prisma</text>
+<text x="948" y="755" font-family="'Trebuchet MS', Arial, sans-serif" font-size="20" fill="#5a4d3e">users · friends · groups · messages</text>
+<line x1="848" y1="500" x2="910" y2="500" stroke="#b65a32" stroke-width="4" marker-end="url(#a)"/>
+<text x="800" y="862" text-anchor="middle" font-family="'Trebuchet MS', Arial, sans-serif" font-size="21" fill="#5a4d3e">Friends &amp; requests · group chats · user search · online presence · notifications · profile pictures</text>
+</svg>
