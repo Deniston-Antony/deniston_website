@@ -125,7 +125,56 @@
     s.textContent = msg; s.className = err ? "err" : ""; s.style.display = "block";
     clearTimeout(timer); if (!keep) timer = setTimeout(function () { s.style.display = "none"; }, err ? 8000 : 3500);
   }
-  function setDirty(d) { S.dirty = d; document.getElementById("dirty").hidden = !d; }
+  var draftTimer;
+  function setDirty(d) {
+    S.dirty = d; document.getElementById("dirty").hidden = !d;
+    clearTimeout(draftTimer);
+    if (!d) { localStorage.removeItem("dn_draft"); return; }
+    // keep unsaved work in this browser, so a reload or a closed tab never loses it
+    draftTimer = setTimeout(function () {
+      try { localStorage.setItem("dn_draft", JSON.stringify({ repo: S.repo, base: S.base, data: S.data })); } catch (e) {}
+    }, 400);
+  }
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+  function same(a, b) { return JSON.stringify(a) === JSON.stringify(b); }
+  function isObj(o) { return o && typeof o === "object" && !Array.isArray(o); }
+
+  /* Three-way merge: base = what this editor loaded, mine = my edits, theirs = the file on GitHub now.
+     Changes made on only one side are kept. "clashes" lists places both sides changed. */
+  function merge3(base, mine, theirs, path, clashes) {
+    if (same(mine, base)) return clone(theirs);
+    if (same(theirs, base) || same(mine, theirs)) return clone(mine);
+    if (isObj(mine) && isObj(theirs)) {
+      var b = isObj(base) ? base : {}, out = {}, keys = {};
+      [b, mine, theirs].forEach(function (o) { Object.keys(o).forEach(function (k) { keys[k] = 1; }); });
+      Object.keys(keys).forEach(function (k) {
+        var inM = k in mine, inT = k in theirs, inB = k in b;
+        if (!inM && inB && same(theirs[k], b[k])) return;           // I deleted it
+        if (!inT && inB && same(mine[k], b[k])) return;             // they deleted it
+        if (!inM) { out[k] = clone(theirs[k]); return; }
+        if (!inT) { out[k] = clone(mine[k]); return; }
+        out[k] = merge3(inB ? b[k] : undefined, mine[k], theirs[k], path.concat(k), clashes);
+      });
+      return out;
+    }
+    if (Array.isArray(mine) && Array.isArray(theirs)) {
+      var bs = (Array.isArray(base) ? base : []).map(function (x) { return JSON.stringify(x); });
+      var ms = mine.map(function (x) { return JSON.stringify(x); });
+      var res = theirs.map(function (x) { return JSON.stringify(x); });
+      bs.forEach(function (x) {                                     // items I removed or changed
+        if (ms.indexOf(x) === -1) { var i = res.indexOf(x); if (i > -1) res.splice(i, 1); else clashes.push(path.join(" › ")); }
+      });
+      ms.forEach(function (x, i) {                                  // items I added or changed
+        if (bs.indexOf(x) > -1 || res.indexOf(x) > -1) return;
+        var at = 0;
+        for (var j = i - 1; j >= 0; j--) { var p = res.indexOf(ms[j]); if (p > -1) { at = p + 1; break; } }
+        res.splice(at, 0, x);
+      });
+      return res.map(function (x) { return JSON.parse(x); });
+    }
+    clashes.push(path.join(" › "));                                 // both changed one value: keep mine
+    return clone(mine);
+  }
   function b64enc(str) { return btoa(unescape(encodeURIComponent(str))); }
   function b64dec(b) { return decodeURIComponent(escape(atob(b.replace(/\n/g, "")))); }
   function previewSrc(p) { return !p ? "" : S.previews[p] || (/^https?:/.test(p) ? p : "../" + p); }
@@ -178,22 +227,44 @@
   function load() {
     status("Loading…", false, true);
     gh("/contents/" + PATH + "?ref=" + BRANCH).then(function (j) {
-      S.data = JSON.parse(b64dec(j.content)); S.sha = j.sha; setDirty(false);
+      var fresh = JSON.parse(b64dec(j.content)), draft = null;
+      try { draft = JSON.parse(localStorage.getItem("dn_draft") || "null"); } catch (e) {}
+      S.sha = j.sha; S.base = clone(fresh);
       document.getElementById("save").hidden = document.getElementById("logout").hidden = false;
-      status("Loaded ✓"); render();
+      if (draft && draft.repo === S.repo && draft.data && !same(draft.data, draft.base)) {
+        var clashes = [];
+        S.data = merge3(draft.base, draft.data, fresh, [], clashes);
+        setDirty(true);
+        status("Restored your unsaved changes from last time — click Save & publish to keep them." +
+          (clashes.length ? " Also changed elsewhere (your version kept): " + clashes.join(", ") : ""), false, true);
+      } else {
+        S.data = fresh; setDirty(false); status("Loaded ✓");
+      }
+      render();
     }).catch(function (e) { status("Sign-in failed: " + e.message, true); showLogin(); });
   }
 
-  function save() {
+  function save(retried) {
     var btn = document.getElementById("save"); btn.disabled = true;
     status("Publishing…", false, true);
-    gh("/contents/" + PATH, { method: "PUT", body: {
-      message: "Update site content via editor", content: b64enc(JSON.stringify(S.data, null, 2) + "\n"), sha: S.sha, branch: BRANCH
-    } }).then(function (j) {
-      S.sha = j.content.sha; setDirty(false);
-      status("Published ✓ — the live site updates in about 1–2 minutes.");
+    var clashes = [];
+    // Get the file as it is on GitHub now; if it changed since this page loaded, merge both versions.
+    gh("/contents/" + PATH + "?ref=" + BRANCH).then(function (j) {
+      if (j.sha !== S.sha) {
+        var theirs = JSON.parse(b64dec(j.content));
+        S.data = merge3(S.base, S.data, theirs, [], clashes);
+        S.sha = j.sha; S.base = clone(theirs); render();
+      }
+      return gh("/contents/" + PATH, { method: "PUT", body: {
+        message: "Update site content via editor", content: b64enc(JSON.stringify(S.data, null, 2) + "\n"), sha: S.sha, branch: BRANCH
+      } });
+    }).then(function (j) {
+      S.sha = j.content.sha; S.base = clone(S.data); setDirty(false);
+      status("Published ✓ — the live site updates in about 1–2 minutes." +
+        (clashes.length ? " Note: these were also changed elsewhere, and your version was kept: " + clashes.join(", ") : ""), false, clashes.length > 0);
     }).catch(function (e) {
-      status("Save failed: " + e.message + (/sha|match/i.test(e.message) ? " (the file was changed elsewhere — reload the page)" : ""), true);
+      if (!retried && /sha|match|conflict/i.test(e.message)) { btn.disabled = false; return save(true); }
+      status("Save failed: " + e.message + " — your changes are kept in this browser; try Save again.", true);
     }).then(function () { btn.disabled = false; });
   }
 
@@ -297,10 +368,10 @@
     app.appendChild(h("div", { class: "panel" }, tab.fields.map(function (f) { return field(S.data[tab.key], f); })));
   }
 
-  document.getElementById("save").addEventListener("click", save);
+  document.getElementById("save").addEventListener("click", function () { save(false); });
   document.getElementById("logout").addEventListener("click", function () {
     if (S.dirty && !confirm("You have unsaved changes. Sign out anyway?")) return;
-    localStorage.removeItem("dn_admin"); S.token = ""; setDirty(false); showLogin();
+    localStorage.removeItem("dn_admin"); S.token = ""; setDirty(false); localStorage.removeItem("dn_draft"); showLogin();
   });
   window.addEventListener("beforeunload", function (e) { if (S.dirty) { e.preventDefault(); e.returnValue = ""; } });
 
