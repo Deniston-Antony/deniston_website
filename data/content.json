@@ -42,6 +42,14 @@
     "intro": "List of my personal and university projects.",
     "items": [
       {
+        "label": "Reinforcement Learning · Humanoid Robotics · 2026",
+        "title": "Humanoid Robots Learning to Stand, Walk and Follow Footsteps (PPO in MuJoCo)",
+        "image": "images/project-humanoid-mujoco.gif",
+        "summary": "Three neural-network controllers for simulated humanoid robots, trained from scratch with **reinforcement learning (PPO)** in the **MuJoCo** physics simulator. There is no motion capture and no hand-written gait: each robot learns to **stand, walk and follow footsteps** by trial and error from a reward function.\n\n**Credit:** this is a replication and study of [LearningHumanoidWalking](https://github.com/rohanpsingh/LearningHumanoidWalking) by Rohan P. Singh and co-authors, whose training framework, environments and reward design it uses. My work: training the three policies, measuring how well they perform, the videos and charts, and the write-up.\n\n**What was trained:**\n• **Unitree H1 – standing:** keeps its balance under small random pushes, trained with sensor noise and randomised physics (domain randomisation).\n• **JVRC-1 – walking:** stands, walks forward and turns on command, guided by a gait clock that tells each foot when to swing.\n• **JVRC-1 – footsteps:** follows planned footsteps on curved, sideways and backward paths, with a curriculum that slowly raises stair height.\n\n**How it works:** the policy (two networks of 2 × 256 units) runs 40 times a second and outputs small changes to a standing pose; a PD controller turns them into motor torques 1,000 times a second. Training uses PPO with Generalized Advantage Estimation, a left-right symmetry loss against limping, and 8–10 simulators in parallel with Ray. Each run took 20,000 iterations (64–80 million simulation steps, 7–19 hours).\n\n**Results (20 test episodes of 10 s per skill):**\n• **Balance is solid:** the robots stayed up in every episode on flat ground, standing, walking, turning and stepping sideways or backward.\n• **Walking is slower than commanded:** 0.09–0.14 m/s when asked for 0.15–0.40 m/s. The likely cause is a reward that barely penalises going too slowly, which is the first thing to change.\n• **Stairs are not solved yet:** the robot stops at the first 10 cm step going up and falls going down. The original authors do show stair climbing, so this is a limit of this training run, not of the method.\n\nSkills: reinforcement learning (PPO, actor-critic, GAE), MuJoCo simulation, humanoid locomotion, reward design, curriculum learning, domain randomisation, PyTorch, Ray, experiment evaluation.",
+        "link": "https://github.com/Deniston-Antony/Humanoid-Mujoco",
+        "demo": ""
+      },
+      {
         "title": "Physical AI Hackathon: Language-Driven Robot Arm (MolmoAct2 / MolmoBot)",
         "label": "Physical AI Hackathon · 2026",
         "image": "images/project-phail-robot-arm.gif",
